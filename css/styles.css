@@ -1397,3 +1397,7 @@ textarea.form-control {
     gap: 14px;
   }
 }
+
+.nav-links a, .nav-menu a {
+  font-weight: 600;
+}
