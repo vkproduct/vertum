@@ -200,13 +200,18 @@ function initContactFormPrefill() {
     statusEl.textContent = 'Thank you! Your message has been sent to vertumtech@gmail.com. We will reply shortly.';
   }
 
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
     const name = form.querySelector('#contactName').value.trim();
     const email = form.querySelector('#contactEmail').value.trim();
+    const platform = form.querySelector('#contactPlatform')?.value || 'General';
+    const product = appSelect ? appSelect.value : 'General Inquiry';
     const message = form.querySelector('#contactMessage').value.trim();
+    const honey = form.querySelector('input[name="_honey"]')?.value || '';
+    const submitBtn = form.querySelector('button[type="submit"]');
 
     if (!name || !email || !message) {
-      e.preventDefault();
       if (statusEl) {
         statusEl.className = 'form-status error';
         statusEl.textContent = 'Please complete your name, email address, and message.';
@@ -216,9 +221,6 @@ function initContactFormPrefill() {
 
     // If opened locally via file://, fall back to user's email client
     if (window.location.protocol === 'file:') {
-      e.preventDefault();
-      const platform = form.querySelector('#contactPlatform')?.value || 'General';
-      const product = appSelect ? appSelect.value : 'General Inquiry';
       const subject = encodeURIComponent(`[Vertum Tech] Inquiry: ${product} (${platform})`);
       const body = encodeURIComponent(
         `Name: ${name}\nEmail: ${email}\nPlatform: ${platform}\nPlugin / Topic: ${product}\n\nMessage:\n${message}`
@@ -226,7 +228,48 @@ function initContactFormPrefill() {
       window.location.href = `mailto:vertumtech@gmail.com?subject=${subject}&body=${body}`;
       if (statusEl) {
         statusEl.className = 'form-status success';
-        statusEl.textContent = 'Opened your email app addressed to vertumtech@gmail.com. On a live domain, this form submits directly.';
+        statusEl.textContent = 'Opened your email app addressed to vertumtech@gmail.com. On the live site, this form submits directly.';
+      }
+      return;
+    }
+
+    const originalBtnText = submitBtn ? submitBtn.textContent : 'Send Message';
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+    }
+    if (statusEl) {
+      statusEl.className = 'form-status info';
+      statusEl.textContent = 'Sending your message...';
+    }
+
+    try {
+      const response = await fetch(form.getAttribute('action') || '/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name, email, platform, product, message, _honey: honey }),
+      });
+
+      const data = await response.json().catch(() => ({}));
+
+      if (!response.ok) {
+        throw new Error(data.error || 'Unable to send message right now.');
+      }
+
+      form.reset();
+      if (statusEl) {
+        statusEl.className = 'form-status success';
+        statusEl.textContent = 'Thank you. Your message has been sent to vertumtech@gmail.com.';
+      }
+    } catch (err) {
+      if (statusEl) {
+        statusEl.className = 'form-status error';
+        statusEl.textContent = `${err.message} You can also email vertumtech@gmail.com directly.`;
+      }
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalBtnText;
       }
     }
   });
