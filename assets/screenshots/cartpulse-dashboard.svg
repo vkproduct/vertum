@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="chartFill1" x1="0" y1="260" x2="0" y2="510" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3E6AE1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#3E6AE1" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" rx="16" fill="#FFFFFF"/>
+  <!-- Top Bar -->
+  <rect width="960" height="52" fill="#F7F8FA"/>
+  <line x1="0" y1="52" x2="960" y2="52" stroke="#E5E7EB"/>
+  <circle cx="24" cy="26" r="5" fill="#D1D5DB"/>
+  <circle cx="42" cy="26" r="5" fill="#D1D5DB"/>
+  <circle cx="60" cy="26" r="5" fill="#D1D5DB"/>
+  <text x="90" y="31" fill="#171A20" font-family="Inter, sans-serif" font-size="14" font-weight="700">CartPulse AI</text>
+  <rect x="192" y="14" width="110" height="24" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="210" y="30" fill="#065F46" font-family="Inter, sans-serif" font-size="11" font-weight="600">Shopify Active</text>
+  <rect x="815" y="13" width="120" height="26" rx="8" fill="#171A20"/>
+  <text x="838" y="30" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="600">+ New Offer</text>
+
+  <!-- Sidebar -->
+  <rect y="52" width="196" height="548" fill="#FAFBFD"/>
+  <line x1="196" y1="52" x2="196" y2="600" stroke="#E5E7EB"/>
+  <rect x="14" y="74" width="168" height="36" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="30" y="97" fill="#171A20" font-family="Inter, sans-serif" font-size="13" font-weight="600">Analytics Overview</text>
+  <text x="30" y="136" fill="#5C5E62" font-family="Inter, sans-serif" font-size="13">Smart Cart Drawer</text>
+  <text x="30" y="172" fill="#5C5E62" font-family="Inter, sans-serif" font-size="13">Upsell Rules</text>
+  <text x="30" y="208" fill="#5C5E62" font-family="Inter, sans-serif" font-size="13">A/B Experiments</text>
+  <text x="30" y="244" fill="#5C5E62" font-family="Inter, sans-serif" font-size="13">Theme Integration</text>
+
+  <!-- Main Header -->
+  <text x="228" y="96" fill="#171A20" font-family="Inter, sans-serif" font-size="22" font-weight="700">Upsell Revenue Performance</text>
+  <text x="228" y="118" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">Last 30 days • Real-time Shopify Checkout &amp; Cart Drawer attribution</text>
+
+  <!-- KPI Cards -->
+  <rect x="228" y="138" width="220" height="96" rx="12" fill="#F7F8FA" stroke="#E5E7EB"/>
+  <text x="248" y="166" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">Attributed Revenue</text>
+  <text x="248" y="202" fill="#171A20" font-family="Inter, sans-serif" font-size="26" font-weight="700">$48,920</text>
+  <text x="366" y="200" fill="#059669" font-family="Inter, sans-serif" font-size="12" font-weight="700">+28.4%</text>
+
+  <rect x="466" y="138" width="220" height="96" rx="12" fill="#F7F8FA" stroke="#E5E7EB"/>
+  <text x="486" y="166" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">Avg. Order Value Lift</text>
+  <text x="486" y="202" fill="#171A20" font-family="Inter, sans-serif" font-size="26" font-weight="700">+$19.40</text>
+  <text x="606" y="200" fill="#3E6AE1" font-family="Inter, sans-serif" font-size="12" font-weight="700">+16.2%</text>
+
+  <rect x="704" y="138" width="224" height="96" rx="12" fill="#F7F8FA" stroke="#E5E7EB"/>
+  <text x="724" y="166" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">Offer Acceptance Rate</text>
+  <text x="724" y="202" fill="#171A20" font-family="Inter, sans-serif" font-size="26" font-weight="700">21.8%</text>
+  <text x="822" y="200" fill="#3E6AE1" font-family="Inter, sans-serif" font-size="12" font-weight="700">Top 5%</text>
+
+  <!-- Main Chart Card -->
+  <rect x="228" y="256" width="700" height="314" rx="14" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="252" y="288" fill="#171A20" font-family="Inter, sans-serif" font-size="15" font-weight="700">Daily Upsell Conversions vs. Baseline</text>
+  <line x1="252" y1="330" x2="904" y2="330" stroke="#F1F5F9" stroke-dasharray="4 4"/>
+  <line x1="252" y1="390" x2="904" y2="390" stroke="#F1F5F9" stroke-dasharray="4 4"/>
+  <line x1="252" y1="450" x2="904" y2="450" stroke="#F1F5F9" stroke-dasharray="4 4"/>
+  <line x1="252" y1="510" x2="904" y2="510" stroke="#E5E7EB"/>
+
+  <path d="M252 486 C310 470, 360 442, 420 426 C480 410, 535 372, 600 356 C665 340, 725 362, 790 326 C840 302, 875 296, 904 288 L904 510 L252 510 Z" fill="url(#chartFill1)"/>
+  <path d="M252 486 C310 470, 360 442, 420 426 C480 410, 535 372, 600 356 C665 340, 725 362, 790 326 C840 302, 875 296, 904 288" stroke="#3E6AE1" stroke-width="3" fill="none"/>
+  <path d="M252 496 C320 492, 390 482, 460 474 C540 468, 620 462, 710 456 C790 452, 850 448, 904 445" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+  <circle cx="790" cy="326" r="6" fill="#3E6AE1" stroke="#FFFFFF" stroke-width="3"/>
+  <rect x="716" y="274" width="144" height="40" rx="8" fill="#171A20"/>
+  <text x="730" y="292" fill="#D1D5DB" font-family="Inter, sans-serif" font-size="10">Peak Day Revenue</text>
+  <text x="730" y="307" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="700">$2,480 (+34%)</text>
+
+  <text x="252" y="542" fill="#8E9299" font-family="Inter, sans-serif" font-size="11">Week 1</text>
+  <text x="462" y="542" fill="#8E9299" font-family="Inter, sans-serif" font-size="11">Week 2</text>
+  <text x="676" y="542" fill="#8E9299" font-family="Inter, sans-serif" font-size="11">Week 3</text>
+  <text x="866" y="542" fill="#8E9299" font-family="Inter, sans-serif" font-size="11">Week 4</text>
+</svg>

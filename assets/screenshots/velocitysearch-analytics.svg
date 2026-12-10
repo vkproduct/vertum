@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" rx="16" fill="#FFFFFF"/>
+  <rect width="960" height="54" fill="#F7F8FA"/>
+  <line x1="0" y1="54" x2="960" y2="54" stroke="#E5E7EB"/>
+  <text x="28" y="33" fill="#171A20" font-family="Inter, sans-serif" font-size="15" font-weight="700">VelocitySearch — Search Insights &amp; Synonym Manager</text>
+
+  <!-- KPI Strip -->
+  <rect x="36" y="80" width="280" height="94" rx="12" fill="#F7F8FA" stroke="#E5E7EB"/>
+  <text x="56" y="108" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">Search-to-Cart Conversion</text>
+  <text x="56" y="146" fill="#059669" font-family="Inter, sans-serif" font-size="28" font-weight="700">11.4%</text>
+
+  <rect x="340" y="80" width="280" height="94" rx="12" fill="#F7F8FA" stroke="#E5E7EB"/>
+  <text x="360" y="108" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">Zero-Result Rate</text>
+  <text x="360" y="146" fill="#3E6AE1" font-family="Inter, sans-serif" font-size="28" font-weight="700">0.7%</text>
+
+  <rect x="644" y="80" width="280" height="94" rx="12" fill="#F7F8FA" stroke="#E5E7EB"/>
+  <text x="664" y="108" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">Indexed WooCommerce SKUs</text>
+  <text x="664" y="146" fill="#171A20" font-family="Inter, sans-serif" font-size="28" font-weight="700">64,210</text>
+
+  <!-- Synonyms Table -->
+  <rect x="36" y="200" width="888" height="364" rx="14" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="60" y="236" fill="#171A20" font-family="Inter, sans-serif" font-size="15" font-weight="700">Top Converting Queries &amp; Custom Merchandising Pinning</text>
+  <line x1="36" y1="256" x2="924" y2="256" stroke="#E5E7EB"/>
+
+  <text x="60" y="294" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="13">"goretex jacket"</text>
+  <text x="310" y="294" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">4,812 searches</text>
+  <text x="480" y="294" fill="#059669" font-family="Inter, sans-serif" font-size="12" font-weight="700">14.2% CTR</text>
+  <rect x="680" y="278" width="210" height="24" rx="6" fill="#F4F4F6"/>
+  <text x="694" y="294" fill="#171A20" font-family="Inter, sans-serif" font-size="11">Pinned: StormPro Shell</text>
+
+  <line x1="60" y1="320" x2="900" y2="320" stroke="#F1F5F9"/>
+  <text x="60" y="358" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="13">"ultralight tent 2p"</text>
+  <text x="310" y="358" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">3,190 searches</text>
+  <text x="480" y="358" fill="#059669" font-family="Inter, sans-serif" font-size="12" font-weight="700">12.8% CTR</text>
+  <rect x="680" y="342" width="210" height="24" rx="6" fill="#F4F4F6"/>
+  <text x="694" y="358" fill="#171A20" font-family="Inter, sans-serif" font-size="11">Synonym: 2-person, duo</text>
+
+  <line x1="60" y1="384" x2="900" y2="384" stroke="#F1F5F9"/>
+  <text x="60" y="422" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="13">"merino base layer"</text>
+  <text x="310" y="422" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">2,645 searches</text>
+  <text x="480" y="422" fill="#3E6AE1" font-family="Inter, sans-serif" font-size="12" font-weight="700">10.6% CTR</text>
+  <rect x="680" y="406" width="210" height="24" rx="6" fill="#F4F4F6"/>
+  <text x="694" y="422" fill="#171A20" font-family="Inter, sans-serif" font-size="11">Boost: In-Stock Margin &gt;45%</text>
+
+  <line x1="60" y1="448" x2="900" y2="448" stroke="#F1F5F9"/>
+  <text x="60" y="486" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="13">"trekking poles carbon"</text>
+  <text x="310" y="486" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">1,980 searches</text>
+  <text x="480" y="486" fill="#059669" font-family="Inter, sans-serif" font-size="12" font-weight="700">15.1% CTR</text>
+  <rect x="680" y="470" width="210" height="24" rx="6" fill="#F4F4F6"/>
+  <text x="694" y="486" fill="#171A20" font-family="Inter, sans-serif" font-size="11">Auto-redirect: /poles</text>
+</svg>

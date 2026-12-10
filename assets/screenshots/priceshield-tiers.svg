@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" rx="16" fill="#FFFFFF"/>
+  <rect width="960" height="54" fill="#F7F8FA"/>
+  <line x1="0" y1="54" x2="960" y2="54" stroke="#E5E7EB"/>
+  <text x="28" y="33" fill="#171A20" font-family="Inter, sans-serif" font-size="15" font-weight="700">PriceShield Pro — B2B Volume &amp; Wholesale Pricing Matrix</text>
+  <rect x="782" y="13" width="150" height="28" rx="8" fill="#171A20"/>
+  <text x="802" y="31" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="700">+ Add Price Tier</text>
+
+  <!-- Customer Segment Tabs -->
+  <rect x="36" y="78" width="156" height="36" rx="10" fill="#171A20"/>
+  <text x="58" y="101" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="700">Gold Distributors</text>
+  <rect x="204" y="78" width="150" height="36" rx="10" fill="#F7F8FA" stroke="#E5E7EB"/>
+  <text x="228" y="101" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12" font-weight="600">Retail Partners</text>
+  <rect x="366" y="78" width="160" height="36" rx="10" fill="#F7F8FA" stroke="#E5E7EB"/>
+  <text x="392" y="101" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12" font-weight="600">Enterprise Net-30</text>
+
+  <!-- Pricing Table -->
+  <rect x="36" y="136" width="888" height="428" rx="14" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="64" y="172" fill="#5C5E62" font-family="Inter, sans-serif" font-size="11" font-weight="700">PRODUCT / COLLECTION</text>
+  <text x="330" y="172" fill="#5C5E62" font-family="Inter, sans-serif" font-size="11" font-weight="700">QTY 10–49</text>
+  <text x="470" y="172" fill="#5C5E62" font-family="Inter, sans-serif" font-size="11" font-weight="700">QTY 50–199</text>
+  <text x="620" y="172" fill="#5C5E62" font-family="Inter, sans-serif" font-size="11" font-weight="700">QTY 200+</text>
+  <text x="770" y="172" fill="#5C5E62" font-family="Inter, sans-serif" font-size="11" font-weight="700">MARGIN GUARD</text>
+  <line x1="36" y1="192" x2="924" y2="192" stroke="#E5E7EB"/>
+
+  <!-- Row 1 -->
+  <text x="64" y="236" fill="#171A20" font-family="Inter, sans-serif" font-size="14" font-weight="700">Commercial Espresso Grinders</text>
+  <text x="64" y="256" fill="#8E9299" font-family="Inter, sans-serif" font-size="11">Base MSRP: $490.00</text>
+  <text x="330" y="242" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="13">$416.50 (-15%)</text>
+  <text x="470" y="242" fill="#3E6AE1" font-family="JetBrains Mono, monospace" font-size="13">$382.20 (-22%)</text>
+  <text x="620" y="242" fill="#059669" font-family="JetBrains Mono, monospace" font-size="13">$343.00 (-30%)</text>
+  <rect x="770" y="224" width="116" height="26" rx="13" fill="#ECFDF5"/>
+  <text x="786" y="241" fill="#065F46" font-family="Inter, sans-serif" font-size="11" font-weight="700">Min 34% GM</text>
+
+  <line x1="64" y1="282" x2="896" y2="282" stroke="#F1F5F9"/>
+  <!-- Row 2 -->
+  <text x="64" y="326" fill="#171A20" font-family="Inter, sans-serif" font-size="14" font-weight="700">Stainless Brew Carafes (Case)</text>
+  <text x="64" y="346" fill="#8E9299" font-family="Inter, sans-serif" font-size="11">Base MSRP: $180.00</text>
+  <text x="330" y="332" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="13">$158.40 (-12%)</text>
+  <text x="470" y="332" fill="#3E6AE1" font-family="JetBrains Mono, monospace" font-size="13">$144.00 (-20%)</text>
+  <text x="620" y="332" fill="#059669" font-family="JetBrains Mono, monospace" font-size="13">$129.60 (-28%)</text>
+  <rect x="770" y="314" width="116" height="26" rx="13" fill="#ECFDF5"/>
+  <text x="786" y="331" fill="#065F46" font-family="Inter, sans-serif" font-size="11" font-weight="700">Min 42% GM</text>
+
+  <line x1="64" y1="372" x2="896" y2="372" stroke="#F1F5F9"/>
+  <!-- Row 3 -->
+  <text x="64" y="416" fill="#171A20" font-family="Inter, sans-serif" font-size="14" font-weight="700">Single-Origin Whole Bean 5lb</text>
+  <text x="64" y="436" fill="#8E9299" font-family="Inter, sans-serif" font-size="11">Base MSRP: $68.00</text>
+  <text x="330" y="422" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="13">$61.20 (-10%)</text>
+  <text x="470" y="422" fill="#3E6AE1" font-family="JetBrains Mono, monospace" font-size="13">$55.76 (-18%)</text>
+  <text x="620" y="422" fill="#059669" font-family="JetBrains Mono, monospace" font-size="13">$51.00 (-25%)</text>
+  <rect x="770" y="404" width="116" height="26" rx="13" fill="#ECFDF5"/>
+  <text x="786" y="421" fill="#065F46" font-family="Inter, sans-serif" font-size="11" font-weight="700">Min 38% GM</text>
+
+  <line x1="64" y1="462" x2="896" y2="462" stroke="#F1F5F9"/>
+  <!-- Footer Status -->
+  <text x="64" y="516" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">Synced automatically across Shopify Functions, BigCommerce Price Lists, and WooCommerce B2B Hooks.</text>
+</svg>

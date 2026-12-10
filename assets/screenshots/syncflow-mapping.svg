@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" rx="16" fill="#FFFFFF"/>
+  <rect width="960" height="54" fill="#F7F8FA"/>
+  <line x1="0" y1="54" x2="960" y2="54" stroke="#E5E7EB"/>
+  <text x="28" y="33" fill="#171A20" font-family="Inter, sans-serif" font-size="15" font-weight="700">SyncFlow ERP — Warehouse &amp; Field Mapping Studio</text>
+
+  <!-- Left Column: BigCommerce Fields -->
+  <rect x="44" y="88" width="360" height="464" rx="14" fill="#F7F8FA" stroke="#E5E7EB"/>
+  <text x="68" y="122" fill="#075985" font-family="Inter, sans-serif" font-size="13" font-weight="700">SOURCE: BIGCOMMERCE V3 CATALOG</text>
+
+  <rect x="68" y="148" width="312" height="54" rx="10" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="86" y="179" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="12">variant.sku</text>
+
+  <rect x="68" y="220" width="312" height="54" rx="10" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="86" y="251" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="12">inventory_level.available</text>
+
+  <rect x="68" y="292" width="312" height="54" rx="10" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="86" y="323" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="12">location.us_east_01</text>
+
+  <rect x="68" y="364" width="312" height="54" rx="10" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="86" y="395" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="12">order.fulfillment_status</text>
+
+  <rect x="68" y="436" width="312" height="54" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="86" y="467" fill="#5C5E62" font-family="JetBrains Mono, monospace" font-size="12">metafield.safety_stock_floor</text>
+
+  <!-- Mapping Bezier Curves -->
+  <path d="M404 175 C460 175, 496 175, 556 175" stroke="#3E6AE1" stroke-width="2.5"/>
+  <path d="M404 247 C460 247, 496 247, 556 247" stroke="#059669" stroke-width="2.5"/>
+  <path d="M404 319 C460 319, 496 319, 556 319" stroke="#6366F1" stroke-width="2.5"/>
+  <path d="M404 391 C460 391, 496 391, 556 391" stroke="#D97706" stroke-width="2.5"/>
+
+  <!-- Right Column: Shopify Target -->
+  <rect x="556" y="88" width="360" height="464" rx="14" fill="#F7F8FA" stroke="#E5E7EB"/>
+  <text x="580" y="122" fill="#166534" font-family="Inter, sans-serif" font-size="13" font-weight="700">TARGET: SHOPIFY ADMIN GRAPHQL</text>
+
+  <rect x="580" y="148" width="312" height="54" rx="10" fill="#FFFFFF" stroke="#BBF7D0"/>
+  <text x="598" y="179" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="12">inventoryItem.sku</text>
+
+  <rect x="580" y="220" width="312" height="54" rx="10" fill="#FFFFFF" stroke="#BBF7D0"/>
+  <text x="598" y="251" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="12">inventorySetQuantities.available</text>
+
+  <rect x="580" y="292" width="312" height="54" rx="10" fill="#FFFFFF" stroke="#C7D2FE"/>
+  <text x="598" y="323" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="12">locationId: gid://Location/9182</text>
+
+  <rect x="580" y="364" width="312" height="54" rx="10" fill="#FFFFFF" stroke="#FDE68A"/>
+  <text x="598" y="395" fill="#171A20" font-family="JetBrains Mono, monospace" font-size="12">fulfillmentOrder.status</text>
+
+  <rect x="580" y="436" width="312" height="54" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="598" y="467" fill="#5C5E62" font-family="JetBrains Mono, monospace" font-size="12">Transform: Math.max(0, qty - 3)</text>
+</svg>

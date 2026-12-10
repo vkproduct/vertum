@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" rx="16" fill="#FFFFFF"/>
+  <rect width="960" height="54" fill="#F7F8FA"/>
+  <line x1="0" y1="54" x2="960" y2="54" stroke="#E5E7EB"/>
+  <text x="28" y="33" fill="#171A20" font-family="Inter, sans-serif" font-size="15" font-weight="700">PriceShield Pro — Multi-Platform Tax &amp; Net-Terms Gate</text>
+
+  <rect x="40" y="88" width="424" height="466" rx="14" fill="#F7F8FA" stroke="#E5E7EB"/>
+  <text x="66" y="126" fill="#171A20" font-family="Inter, sans-serif" font-size="16" font-weight="700">Wholesale Registration &amp; VAT Validation</text>
+  <text x="66" y="152" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">Auto-approve EU VIES &amp; US Tax-Exempt resale certificates</text>
+
+  <rect x="66" y="182" width="372" height="68" rx="10" fill="#FFFFFF" stroke="#A7F3D0"/>
+  <text x="84" y="210" fill="#171A20" font-family="Inter, sans-serif" font-size="13" font-weight="700">EU VIES VAT Auto-Verification</text>
+  <text x="84" y="232" fill="#059669" font-family="Inter, sans-serif" font-size="11">Enabled • Reverse-charge tax exemption active</text>
+
+  <rect x="66" y="268" width="372" height="68" rx="10" fill="#FFFFFF" stroke="#C7D2FE"/>
+  <text x="84" y="296" fill="#171A20" font-family="Inter, sans-serif" font-size="13" font-weight="700">Minimum Order Value (MOV) Guard</text>
+  <text x="84" y="318" fill="#3730A3" font-family="Inter, sans-serif" font-size="11">Enforce $500 minimum for Gold Distributors</text>
+
+  <rect x="66" y="354" width="372" height="68" rx="10" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="84" y="382" fill="#171A20" font-family="Inter, sans-serif" font-size="13" font-weight="700">Hide Retail Prices for Guests</text>
+  <text x="84" y="404" fill="#075985" font-family="Inter, sans-serif" font-size="11">Show "Login for Trade Pricing" CTA</text>
+
+  <rect x="66" y="440" width="372" height="68" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="84" y="468" fill="#171A20" font-family="Inter, sans-serif" font-size="13" font-weight="700">Net-30 / Net-60 Invoice Checkout</text>
+  <text x="84" y="490" fill="#5C5E62" font-family="Inter, sans-serif" font-size="11">Auto-syncs PDF invoices to QuickBooks &amp; Xero</text>
+
+  <!-- Right Panel: Platform Targets -->
+  <rect x="496" y="88" width="424" height="466" rx="14" fill="#F7F8FA" stroke="#E5E7EB"/>
+  <text x="522" y="126" fill="#171A20" font-family="Inter, sans-serif" font-size="16" font-weight="700">Connected Storefronts</text>
+  <text x="522" y="152" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">Single source of truth for omnichannel B2B catalogs</text>
+
+  <rect x="522" y="182" width="372" height="96" rx="12" fill="#FFFFFF" stroke="#BBF7D0"/>
+  <text x="544" y="214" fill="#166534" font-family="Inter, sans-serif" font-size="13" font-weight="700">Shopify Plus (B2B Catalogs)</text>
+  <text x="544" y="238" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">Native Shopify Functions • Zero theme flicker</text>
+  <text x="544" y="260" fill="#059669" font-family="JetBrains Mono, monospace" font-size="11">● Synced 12s ago</text>
+
+  <rect x="522" y="296" width="372" height="96" rx="12" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="544" y="328" fill="#075985" font-family="Inter, sans-serif" font-size="13" font-weight="700">BigCommerce Enterprise</text>
+  <text x="544" y="352" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">Customer Groups + Price Lists API v3</text>
+  <text x="544" y="374" fill="#059669" font-family="JetBrains Mono, monospace" font-size="11">● Synced 14s ago</text>
+
+  <rect x="522" y="410" width="372" height="96" rx="12" fill="#FFFFFF" stroke="#C7D2FE"/>
+  <text x="544" y="442" fill="#3730A3" font-family="Inter, sans-serif" font-size="13" font-weight="700">WordPress / WooCommerce</text>
+  <text x="544" y="466" fill="#5C5E62" font-family="Inter, sans-serif" font-size="12">High-Performance Order Storage (HPOS) ready</text>
+  <text x="544" y="488" fill="#059669" font-family="JetBrains Mono, monospace" font-size="11">● Synced 19s ago</text>
+</svg>
