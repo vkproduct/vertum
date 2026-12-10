@@ -1401,3 +1401,7 @@ textarea.form-control {
 .nav-links a, .nav-menu a {
   font-weight: 600;
 }
+
+header a, nav a, .nav-links a, .nav-menu a, .btn {
+  font-weight: 500;
+}
